@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bereket</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Hero Section -->
+<header class="hero">
+  <canvas id="particles"></canvas>
+  <div class="hero-overlay"></div>
+  <nav class="navbar">
+    <div class="logo">Bereket</div>
+    <ul class="nav-links">
+      <li><a href="#portfolio">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="hero-content">
+    <h1>Hello, I'm <span>Bereket Assefa</span></h1>
+    <p>Creative Graphic Designer | Banners | Thumbnails | Packaging | T-Shirts</p>
+    <a href="#portfolio" class="btn">See My Work</a>
+  </div>
+</header>
+
+<!-- About Me Section -->
+<section id="about" class="about section">
+  <h2 class="section-title">About Me</h2>
+  <div class="about-content">
+    <p class="intro">
+      I’m <strong>Bereket Assefa</strong>, a passionate and detail-oriented Graphic Designer with a strong foundation in Computer Science. I recently graduated with distinction from <strong>Hawassa University</strong>, where I honed my skills in visual branding, packaging design, and creative problem-solving.
+    </p>
+
+    <p class="intro">
+      With expertise in <strong>Adobe Photoshop</strong> and <strong>Illustrator</strong>, I craft high-quality designs—from posters, flyers, banners, logos, product packaging, to digital thumbnails. My professional experience includes working as a Graphic Designer for the <strong>Enset Project at Arbaminch University</strong>, creating impactful branding materials tailored to technical and cultural needs.
+    </p>
+
+    <p class="intro">
+      What drives me is the intersection of creativity and functionality. Whether collaborating with teams or working independently, I thrive on delivering visually compelling designs that communicate ideas effectively. Fluent in English and Amharic, I bring a global perspective to my work while staying rooted in the local context.
+    </p>
+
+    <h3 class="skills-title">My Skills</h3>
+    <div class="skills">
+      <div class="skill">
+        <h4>Banners</h4>
+        <div class="skill-bar"><div style="width:90%"></div></div>
+      </div>
+      <div class="skill">
+        <h4>Thumbnails</h4>
+        <div class="skill-bar"><div style="width:85%"></div></div>
+      </div>
+      <div class="skill">
+        <h4>Packaging</h4>
+        <div class="skill-bar"><div style="width:80%"></div></div>
+      </div>
+      <div class="skill">
+        <h4>T-Shirts</h4>
+        <div class="skill-bar"><div style="width:75%"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="portfolio section">
+  <h2 class="section-title">My Work</h2>
+  <div class="filter-buttons">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="banner">Banners</button>
+    <button data-filter="thumbnail">Thumbnails</button>
+    <button data-filter="packaging">Packaging</button>
+    <button data-filter="tshirt">T-Shirts</button>
+  </div>
+  <div class="grid">
+    <div class="card banner" data-images="images/banner/40x30.jpg,images/banner/newnew.jpg,images/banner/2222machinerybanner.jpg,images/banner/thelastbanner.jpg">
+  <img src="images/banner/40x30.jpg" alt="Banner Design">
+  <div class="overlay-text">Banner Design</div>
+</div>
+
+    <div class="card thumbnail" data-images="images/thumbnail/financial.png,images/thumbnail/free.png,images/thumbnail/money.png,images/thumbnail/profit.png,images/thumbnail/yonas.png,images/thumbnail/MRbest.png">
+      <img src="images/thumbnail/money.png" alt="YouTube Thumbnails">
+      <div class="overlay-text">YouTube Thumbnails</div> 
+    </div>
+    <div class="card packaging" data-images="images/product/sticker.jpg,images/product/po.jpg">
+      <img src="images/product/sticker.jpg" alt="Product Packaging">
+      <div class="overlay-text">Product Packaging</div>
+    </div>
+    <div class="card tshirt" data-images="images/t-shirt/Screenshot2025-08-1511052.jpeg,images/t-shirt/Screenshot2025-08-1523340.jpeg,images/t-shirt/t-shirtfron.jpeg,images/t-shirt/bac.jpeg">
+      <img src="images/t-shirt/Screenshot2025-08-1511052.jpeg" alt="T-Shirt Designs">
+      <div class="overlay-text">T-Shirt Designs</div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="services section">
+  <h2 class="section-title">Services</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <h3>Banners & Thumbnails</h3>
+      <p>High-quality designs for digital media and social platforms.</p>
+    </div>
+    <div class="service-card">
+      <h3>Product Packaging</h3>
+      <p>Creative packaging designs that make your products stand out.</p>
+    </div>
+    <div class="service-card">
+      <h3>Brochures & Print</h3>
+      <p>Professional print-ready designs for brochures and marketing materials.</p>
+    </div>
+    <div class="service-card">
+      <h3>T-Shirt Designs</h3>
+      <p>Custom, creative designs for apparel and merchandise.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+  <div class="contact-container">
+    <h2>Contact Me</h2>
+    <p>Let's work together!</p>
+    <div class="contact-info">
+      <div class="contact-item">
+        <h3>Phone</h3>
+        <p>+251 961 704 264</p>
+      </div>
+      <div class="contact-item">
+        <h3>Email</h3>
+        <p>bekiabi90@gmail.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 Bereket. All Rights Reserved.</p>
+</footer>
+
+<!-- Modal Preview -->
+<div id="previewModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="modalImage">
+  <div class="caption"></div>
+  <a class="prev">&#10094;</a>
+  <a class="next">&#10095;</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
